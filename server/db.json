@@ -1,0 +1,127 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "product_name": "Laptop Dell",
+      "image": "https://via.placeholder.com/150",
+      "price": 1500,
+      "quantity": 10,
+      "created_at": "2025-09-16"
+    },
+    {
+      "id": 2,
+      "product_name": "Chuột Logitech",
+      "image": "https://via.placeholder.com/150",
+      "price": 25,
+      "quantity": 50,
+      "created_at": "2025-09-15"
+    },
+    {
+      "id": 3,
+      "product_name": "Bàn phím cơ",
+      "image": "https://via.placeholder.com/150",
+      "price": 70,
+      "quantity": 30,
+      "created_at": "2025-09-14"
+    },
+    {
+      "id": 4,
+      "product_name": "Tai nghe Sony",
+      "image": "https://via.placeholder.com/150",
+      "price": 120,
+      "quantity": 20,
+      "created_at": "2025-09-13"
+    },
+    {
+      "id": 5,
+      "product_name": "Màn hình LG",
+      "image": "https://via.placeholder.com/150",
+      "price": 300,
+      "quantity": 15,
+      "created_at": "2025-09-12"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "studentName": "Nguyễn Thị Lan",
+      "email": "lannt@gmail.com",
+      "address": "Hải Châu, Đà Nẵng",
+      "phone": "0911112233",
+      "status": true,
+      "createAt": "2023-02-10"
+    },
+    {
+      "id": 2,
+      "studentName": "Trần Văn Minh",
+      "email": "minhtv@gmail.com",
+      "address": "Cầu Giấy, Hà Nội",
+      "phone": "0922223344",
+      "status": false,
+      "createAt": "2022-11-05"
+    },
+    {
+      "id": 3,
+      "studentName": "Lê Thị Hoa",
+      "email": "hoalt@gmail.com",
+      "address": "Thanh Khê, Đà Nẵng",
+      "phone": "0933334455",
+      "status": true,
+      "createAt": "2024-04-18"
+    },
+    {
+      "id": 4,
+      "studentName": "Phạm Văn Nam",
+      "email": "namph@gmail.com",
+      "address": "Thủ Đức, TP.HCM",
+      "phone": "0944445566",
+      "status": false,
+      "createAt": "2021-09-09"
+    },
+    {
+      "id": 5,
+      "studentName": "Hoàng Thị Mai",
+      "email": "maih@gmail.com",
+      "address": "Hồng Bàng, Hải Phòng",
+      "phone": "0955556677",
+      "status": true,
+      "createAt": "2023-06-21"
+    },
+    {
+      "id": 6,
+      "studentName": "Đỗ Văn Quang",
+      "email": "quangdv@gmail.com",
+      "address": "Biên Hòa, Đồng Nai",
+      "phone": "0966667788",
+      "status": false,
+      "createAt": "2022-12-01"
+    },
+    {
+      "id": 7,
+      "studentName": "Ngô Thị Hạnh",
+      "email": "hanhnt@gmail.com",
+      "address": "Ninh Kiều, Cần Thơ",
+      "phone": "0977778899",
+      "status": true,
+      "createAt": "2025-01-15"
+    },
+    {
+      "id": 8,
+      "studentName": "Vũ Văn Khánh",
+      "email": "khanhv@gmail.com",
+      "address": "Nam Từ Liêm, Hà Nội",
+      "phone": "0988889900",
+      "status": false,
+      "createAt": "2024-09-27"
+    },
+    {
+      "id": 9,
+      "studentName": "Bùi Thị Thu",
+      "email": "thubt@gmail.com",
+      "address": "Quận 1, TP.HCM",
+      "phone": "0999990011",
+      "status": true,
+      "createAt": "2023-07-12"
+    }
+  ]
+}
